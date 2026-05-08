@@ -1,0 +1,153 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centre de Langues</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Global Language Center</h1>
+
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#languages">Langues</a>
+    <a href="#teachers">Professeurs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Apprenez les langues avec les meilleurs professeurs</h2>
+  <p>Inscription facile • Plusieurs niveaux • Formation moderne</p>
+  <button onclick="showMessage()">Commencer</button>
+  <p id="message"></p>
+</section>
+
+<section class="form-section">
+
+  <div class="form-container">
+    <h2>Connexion</h2>
+
+    <form id="loginForm">
+      <input type="email" placeholder="Votre Email" required>
+      <input type="password" placeholder="Mot de passe" required>
+      <button type="submit">Se connecter</button>
+    </form>
+  </div>
+
+  <div class="form-container">
+    <h2>Inscription Étudiant</h2>
+
+    <form id="registerForm">
+
+      <input type="text" id="name" placeholder="Nom complet" required>
+
+      <input type="email" id="email" placeholder="Adresse Email" required>
+
+      <input type="password" id="password" placeholder="Mot de passe" required>
+
+      <select id="language">
+        <option>Choisir une langue</option>
+        <option>Anglais</option>
+        <option>Français</option>
+        <option>Espagnol</option>
+        <option>Allemand</option>
+        <option>Arabe</option>
+      </select>
+
+      <select id="level">
+        <option>Choisir le niveau</option>
+        <option>Débutant</option>
+        <option>Intermédiaire</option>
+        <option>Avancé</option>
+      </select>
+
+      <button type="submit">S'inscrire</button>
+
+      <p id="result"></p>
+
+    </form>
+  </div>
+
+</section>
+
+<section id="languages">
+  <h2>Nos Langues</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Anglais</h3>
+      <p>Formation complète avec pratique orale.</p>
+    </div>
+
+    <div class="card">
+      <h3>Français</h3>
+      <p>Apprenez la grammaire et la communication.</p>
+    </div>
+
+    <div class="card">
+      <h3>Espagnol</h3>
+      <p>Programme moderne pour tous les niveaux.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="teachers">
+  <h2>Nos Professeurs</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Sarah Martin</h3>
+      <p>Professeure d'anglais avec 10 ans d'expérience.</p>
+    </div>
+
+    <div class="card">
+      <h3>Ahmed Benali</h3>
+      <p>Professeur de français spécialisé en communication.</p>
+    </div>
+
+    <div class="card">
+      <h3>Maria Lopez</h3>
+      <p>Professeure d'espagnol dynamique et professionnelle.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="why-us">
+  <h2>Pourquoi choisir notre centre ?</h2>
+
+  <ul>
+    <li>✔ Professeurs qualifiés</li>
+    <li>✔ Cours interactifs</li>
+    <li>✔ Certificat reconnu</li>
+    <li>✔ Horaires flexibles</li>
+    <li>✔ Apprentissage moderne</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+
+  <p>Email : contact@languagecenter.com</p>
+
+  <p>Adresse : Rabat, Maroc</p>
+
+  <p>Téléphone : +212 600000000</p>
+</section>
+
+<footer>
+  <p>© 2026 Global Language Center</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
